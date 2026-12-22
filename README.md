@@ -1,11 +1,10 @@
 # 🎄 DecoChristmasBed 3D 🎄 (created this AI)
 ### Festive 3D Knitted Bed Resource Pack for Minecraft 26.4.1 (LabPBR 1.3)
 
-**[🇺🇸 English Description](#english-description)** • **[🇷🇺 Русское описание](#russian-description)**
+**[🇺🇸 English Description](#-english-description)** • **[🇷🇺 Русское описание](#-русское-описание)**
 
 ---
 
-<a id="english-description"></a>
 ## 🇺🇸 English Description
 
 # 🎄 DecoChristmasBed 3D 🎄 (created this AI)
@@ -43,7 +42,6 @@ Bring a warm, handcrafted holiday atmosphere to your Minecraft bedroom! **DecoCh
 
 ---
 
-<a id="russian-description"></a>
 ## 🇷🇺 Русское описание
 
 # 🎄 DecoChristmasBed 3D 🎄 (created this AI)
