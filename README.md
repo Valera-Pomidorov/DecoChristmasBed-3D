@@ -2,7 +2,8 @@
 
 ### Festive 3D Knitted Bed Resource Pack for Minecraft 26.4.1 (LabPBR 1.3)
 
-**[🇺🇸 English Description](#english-description)** • **🇷🇺 Русское описание**
+**[🇺🇸 English Description](#english-description)** • **[🇷🇺 Русское описание](#russian-description)**
+
 
 ***
 
