@@ -83,3 +83,7 @@ Bring a warm, handcrafted holiday atmosphere to your Minecraft bedroom! **DecoCh
 *DecoTablesRGB • DecoMonitorsRGB • DecoHeadphonesRGB • DecoLaptopRGB • ChristmasWreathDoor 3D*
 
 Created by Valera-Pomidorov 🍅
+
+
+<img width="3750" height="2104" alt="image" src="https://github.com/user-attachments/assets/d9197999-2854-4e49-a81e-f554b616c7a1" />
+
