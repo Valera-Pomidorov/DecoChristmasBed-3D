@@ -80,7 +80,7 @@ Bring a warm, handcrafted holiday atmosphere to your Minecraft bedroom! **DecoCh
 ---
 
 ### 🛋️ More from the "Deco" 3D Series / Другие паки серии "Deco"
-*DecoTablesRGB • DecoMonitorsRGB • DecoHeadphonesRGB • DecoLaptopRGB • ChristmasWreathDoor 3D*
+*DecoTablesRGB • DecoMonitorsRGB • DecoHeadphonesRGB • DecoLaptopRGB*
 
 Created by Valera-Pomidorov 🍅
 
